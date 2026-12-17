@@ -478,8 +478,8 @@ def map_dot(data: dict) -> str:
 
 
 def log_query(record: dict) -> None:
-    with QUERY_LOG.open("a", encoding="utf-8") as f:
-        f.write(json.dumps(record) + "\n")
+    """Kept in the visitor's own session, so every visit starts with an empty dashboard."""
+    st.session_state.setdefault("queries", []).append(record)
 
 
 QUICK_WHOLE_LIMIT = 60_000
@@ -711,13 +711,16 @@ elif page == "Mind map":
     else:
         left, right = st.columns([3, 1], vertical_alignment="bottom")
         paper = left.selectbox("Choose a paper", all_names)
-        saved = load_maps().get(paper)
+        shown = st.session_state.setdefault("shown_maps", set())
+        saved = load_maps().get(paper) if paper in shown else None
         if right.button("Make it again" if saved else "Create mind map", type="primary",
                         icon=":material/auto_awesome:", width="stretch"):
             with st.spinner("Reading the paper and drawing the map. This can take up to a minute..."):
                 try:
-                    make_map(paper)
-                    saved = load_maps().get(paper)
+                    if saved or paper not in load_maps():
+                        make_map(paper)
+                    shown.add(paper)
+                    st.rerun()
                 except Exception as exc:
                     st.error(f"Couldn't make the map. {type(exc).__name__}: {exc}")
         if saved:
@@ -726,11 +729,7 @@ elif page == "Mind map":
             st.caption("Page numbers show where each point comes from. Hover over the map for the fullscreen button.")
 
 else:
-    records = []
-    if QUERY_LOG.exists():
-        for line in QUERY_LOG.read_text(encoding="utf-8").splitlines():
-            with contextlib.suppress(json.JSONDecodeError):
-                records.append(json.loads(line))
+    records = st.session_state.get("queries", [])
     df = pd.DataFrame(records)
     a, b, c, d = st.columns(4)
     a.metric("Papers indexed", len(papers))
