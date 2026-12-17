@@ -1,0 +1,22 @@
+{
+  "Faith_in_AI_can_narrow_the_futures_individuals_consider.pdf": {
+    "title": "Faith in AI can narrow the futures individuals consider",
+    "summary_bullets": [
+      "Problem: Predictive AI systems are increasingly embedded in human decision environments and may alter how people reason about their own future actions, potentially narrowing perceived options and causing them to forgo guaranteed rewards.",
+      "Method: The authors conducted four preregistered online experiments (N = 1,305) adapting Newcomb's paradox across AI versus random controls, interactive (GPT-4.1) and non-interactive interfaces, real-world vignette scenarios, and a five-round repeated feedback task.",
+      "Main finding: Over 40% of participants treated AI as a predictive authority and chose one-boxing, increasing the odds of forgoing a guaranteed reward by 3.39 (95% CI: 2.45\u20134.70), reducing earnings by 10.7\u201342.9%, and persisting across vignettes and repeated prediction failures."
+    ],
+    "key_takeaways": [
+      "AI framing shifted participants from causal to evidential reasoning without revealing predictions or reliability: participants assumed above-chance accuracy (62.1%\u201362.9%) despite no accuracy data, and higher AI literacy (p = 0.011) and risk-taking (p = 0.003) were associated with one-boxing.",
+      "Repeated interaction created self-fulfilling dynamics: overall fixed-policy AI accuracy rose from 50.7% to 59.2% (p = 0.002) via human adaptation, and one-boxing remained elevated (30.6% vs. 15.3% random baseline) even after five consecutive prediction failures.",
+      "Limitations and scope: The minimal controlled paradigm omits strategic incentives, social norms, and cultural context and used no actual algorithmic prediction; additionally, human-expert predictions produced a stronger effect than AI in vignettes (odds ratio = 1.67, p = 0.032)."
+    ],
+    "topic_tags": [
+      "ai prediction",
+      "newcomb's paradox",
+      "decision theory",
+      "human-ai interaction",
+      "evidential reasoning"
+    ]
+  }
+}

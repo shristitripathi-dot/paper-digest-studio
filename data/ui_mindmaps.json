@@ -1,0 +1,236 @@
+{
+  "BERT4beam_Large_AI_Model_Enabled_Generalized_Beamforming_Optimization.pdf": {
+    "topic": "Generalized Beamforming Optimization via Large Models",
+    "branches": [
+      {
+        "name": "Problem",
+        "points": [
+          {
+            "text": "Maximize system utility for beamforming optimization under transmit power constraints.",
+            "page": 3
+          },
+          {
+            "text": "Traditional optimization methods require high computational time and lack real-time adaptability.",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "name": "Method",
+        "points": [
+          {
+            "text": "Proposed BERT4beam framework tokenizes channel state information for sequence learning tasks.",
+            "page": 1
+          },
+          {
+            "text": "Developed a single-task BERT approach with embedding, transformer blocks, and output layers.",
+            "page": 4
+          },
+          {
+            "text": "Developed a multi-task UBERT model incorporating element-wise tokenization and antenna encoding.",
+            "page": 6
+          }
+        ]
+      },
+      {
+        "name": "Results",
+        "points": [
+          {
+            "text": "Achieved near-optimal performance compared to conventional optimization methods across tasks.",
+            "page": 1
+          },
+          {
+            "text": "Outperformed existing artificial intelligence models with strong adaptability and generalizability.",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "name": "Limitations",
+        "points": [
+          {
+            "text": "Existing large language models focus on natural language data, lacking wireless-specific design.",
+            "page": 1
+          },
+          {
+            "text": "Direct application of text-based large models is difficult due to numerical wireless signals.",
+            "page": 2
+          },
+          {
+            "text": "Prior works primarily focus on single-task optimization without generalizability across diverse objectives.",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "name": "Future work",
+        "points": [
+          {
+            "text": "Extend the framework to develop large models for various physical-layer tasks.",
+            "page": 13
+          },
+          {
+            "text": "Enable more generalizable and adaptive artificial intelligence-driven strategies for wireless communication systems.",
+            "page": 13
+          }
+        ]
+      }
+    ]
+  },
+  "Faith_in_AI_can_narrow_the_futures_individuals_consider.pdf": {
+    "topic": "Faith in AI can narrow futures",
+    "branches": [
+      {
+        "name": "Problem",
+        "points": [
+          {
+            "text": "AI predictions can alter reasoning and lead to forgoing rewards.",
+            "page": 1
+          },
+          {
+            "text": "Predictions may narrow the set of futures individuals consider.",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "name": "Method",
+        "points": [
+          {
+            "text": "Used a behavioral implementation of Newcomb's paradox with 1,305 participants.",
+            "page": 1
+          },
+          {
+            "text": "Conducted four preregistered online studies testing choices and vignettes.",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "name": "Results",
+        "points": [
+          {
+            "text": "AI predictions significantly increased the odds of forgoing guaranteed rewards.",
+            "page": 3
+          },
+          {
+            "text": "Realized earnings were reduced by 10.7 to 42.9 percent.",
+            "page": 3
+          },
+          {
+            "text": "Repeated interactions showed behavior could act as a self-fulfilling prophecy.",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "name": "Limitations",
+        "points": [
+          {
+            "text": "Design omitted real-world features like strategic interaction and social norms.",
+            "page": 9
+          },
+          {
+            "text": "AI systems did not perform actual algorithmic predictions during the tasks.",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "name": "Future work",
+        "points": [
+          {
+            "text": "Examine how psychological effects interact with demonstrably predictive systems.",
+            "page": 9
+          },
+          {
+            "text": "Study real-world AI systems with verifiable predictive accuracy.",
+            "page": 9
+          }
+        ]
+      }
+    ]
+  },
+  "1706.03762v7.pdf": {
+    "topic": "Attention Is All You Need",
+    "branches": [
+      {
+        "name": "Problem",
+        "points": [
+          {
+            "text": "Recurrent models preclude parallelization within training examples due to sequential computation.",
+            "page": 2
+          },
+          {
+            "text": "Learning long-range dependencies is challenging due to path lengths in networks.",
+            "page": 6
+          }
+        ]
+      },
+      {
+        "name": "Method",
+        "points": [
+          {
+            "text": "Proposed the Transformer, a simple network architecture based solely on attention.",
+            "page": 1
+          },
+          {
+            "text": "Uses stacked self-attention and point-wise fully connected layers for encoder and decoder.",
+            "page": 3
+          },
+          {
+            "text": "Employs scaled dot-product attention and multi-head attention mechanisms.",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "name": "Results",
+        "points": [
+          {
+            "text": "Achieved 28.4 BLEU on WMT 2014 English-to-German, outperforming previous models.",
+            "page": 1
+          },
+          {
+            "text": "Established a state-of-the-art single-model BLEU score of 41.8 on English-to-French.",
+            "page": 1
+          },
+          {
+            "text": "Generalized well to English constituency parsing tasks with high F1 scores.",
+            "page": 10
+          }
+        ]
+      },
+      {
+        "name": "Limitations",
+        "points": [
+          {
+            "text": "Dot products grow large for large values of dk, pushing softmax into small gradients.",
+            "page": 4
+          },
+          {
+            "text": "Full self-attention has high computational complexity for very long sequences.",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "name": "Future work",
+        "points": [
+          {
+            "text": "Plan to apply attention-based models to other tasks and modalities like images, audio, and video.",
+            "page": 10
+          },
+          {
+            "text": "Investigate local, restricted attention mechanisms to efficiently handle large inputs and outputs.",
+            "page": 10
+          },
+          {
+            "text": "Make generation less sequential as another research goal.",
+            "page": 10
+          }
+        ]
+      }
+    ]
+  }
+}
